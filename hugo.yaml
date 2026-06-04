@@ -1,0 +1,84 @@
+baseURL: "https://heylach.github.io/security-notes/"
+locale: zh-TW
+title: "Security Notes"
+theme: PaperMod
+paginate: 10
+
+enableRobotsTXT: true
+buildDrafts: false
+buildFuture: false
+buildExpired: false
+
+params:
+  env: production
+  title: Security Notes
+  description: "資安學習筆記 — CTF、工具使用、漏洞研究、學習路線"
+  author: heyla
+  defaultTheme: dark
+  ShowReadingTime: true
+  ShowShareButtons: false
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowRssButtonInSectionTermList: true
+  UseHugoToc: true
+  showtoc: true
+  tocopen: false
+  comments: false
+  hidemeta: false
+  hideSummary: false
+
+  homeInfoParams:
+    Title: "Security Notes"
+    Content: |
+      資安學習筆記，記錄 CTF writeup、工具使用、漏洞研究與學習路線。
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/heylach"
+
+  assets:
+    disableHLJS: true
+
+  label:
+    text: "Security Notes"
+
+menu:
+  main:
+    - identifier: ctf
+      name: CTF Writeup
+      url: /ctf/
+      weight: 10
+    - identifier: tools
+      name: 工具筆記
+      url: /tools/
+      weight: 20
+    - identifier: vulns
+      name: 漏洞研究
+      url: /vulns/
+      weight: 30
+    - identifier: roadmap
+      name: 學習路線
+      url: /roadmap/
+      weight: 40
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 50
+
+taxonomies:
+  tag: tags
+  category: categories
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+  highlight:
+    noClasses: false
+    anchorLineNos: true
+    codeFences: true
+    guessSyntax: true
+    lineNos: true
+    style: monokai
